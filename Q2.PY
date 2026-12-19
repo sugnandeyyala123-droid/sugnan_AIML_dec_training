@@ -8,7 +8,17 @@ print(marks_tuple, "type", type(marks_tuple))
 print("highest marks:", max(marks_list))
 print("lowest marks:", min(marks_list))
 
-count = (marks_list[0] >= 40) + (marks_list[1] >= 40) + (marks_list[2] >= 40) + (marks_list[3] >= 40) + (marks_list[4] >= 40)
+count = 0
+if marks_list[0] >= 40:
+    count += 1
+if marks_list[1] >= 40:
+    count += 1
+if marks_list[2] >= 40:
+    count += 1
+if marks_list[3] >= 40:
+    count += 1
+if marks_list[4] >= 40:
+    count += 1
 print("marks above 40:", count)
 
 valid = ((0<marks_list[0]<100) and (0<marks_list[1]<100) and (0<marks_list[2]<100) and (0<marks_list[3]<100) and (0<marks_list[4]<100))
